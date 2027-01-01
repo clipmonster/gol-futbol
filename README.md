@@ -30,7 +30,7 @@
 ## 🔧 Nasıl kurulur?
 1. [Fabric](https://fabricmc.net/use/installer/)'i Minecraft **26.4** için kur.
 2. [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)'nin 26.4 sürümünü indir.
-3. [Bu modu indir](https://github.com/clipmonster/gol-futbol/releases/latest) (`gol-futbol-1.0.0.jar`).
+3. [Bu modu indir](https://github.com/clipmonster/gol-futbol/releases/latest) (`gol-futbol-1.0.1.jar`).
 4. İki dosyayı da `mods` klasörüne at. Klasörü açmak için: Windows + R, sonra `%appdata%\.minecraft\mods`
 5. Oyunu Fabric ile aç, dünyana gir ve `/futbol mac` yaz.
 

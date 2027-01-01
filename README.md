@@ -90,7 +90,9 @@ Topa vurmak için elin boş olmalı.
 3. Op olan kişi `/futbol mac arkadas` ya da `/futbol mac botsuz` yazar. En az 2 oyuncu gerekir.
 
 ## ❓ Sık sorulanlar
-**Bedrock'ta çalışır mı?** Hayır, bu sürüm sadece Java için. Bedrock sürümü yapılıyor.
+**Bedrock'ta çalışır mı?** Bu sürüm Java için. Bedrock sürümü [burada](https://github.com/clipmonster/gol-futbol-bedrock).
+
+**Voleybol da var mı?** Evet, [burada](https://github.com/clipmonster/smac-voleybol).
 
 **Başka Minecraft sürümünde çalışır mı?** Şimdilik sadece 26.4.
 
